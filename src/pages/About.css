@@ -1,0 +1,173 @@
+:root {
+  --brand: #ec4899;
+  --brand-dark: #d63687;
+  --muted: #666;
+  --card-shadow: 0 8px 30px rgba(0,0,0,0.08);
+  --max-width: 1100px;
+}
+
+.about-page {
+  max-width: var(--max-width);
+  margin: 40px auto;
+  padding: 0 20px 80px;
+  font-family: "Poppins", sans-serif;
+  color: #222;
+}
+
+/* HERO */
+.about-hero {
+  display: flex;
+  gap: 36px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 36px;
+}
+
+.about-text {
+  flex: 1 1 420px;
+}
+
+.about-text h1 {
+  color: var(--brand);
+  font-size: 34px;
+  margin: 0 0 12px;
+}
+
+.lede {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.highlights {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0,1fr));
+  gap: 8px;
+}
+
+.highlights li {
+  color: #333;
+  font-weight: 500;
+}
+
+/* CTA */
+.cta-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--brand), var(--brand-dark));
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 8px 18px rgba(236,72,153,0.18);
+}
+
+/* HERO IMAGE */
+.about-image {
+  flex: 0 0 420px;
+  display: flex;
+  justify-content: center;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: var(--card-shadow);
+}
+
+/* VALUES CARDS */
+.about-values {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 10px;
+}
+
+.value-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: var(--card-shadow);
+}
+
+.value-card .icon {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.value-card h3 {
+  margin: 0 0 8px;
+  color: #222;
+}
+
+.value-card p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* VISION */
+.about-vision {
+  margin-top: 34px;
+  background: linear-gradient(180deg,#fff,#fff);
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: var(--card-shadow);
+}
+
+.about-vision h2 {
+  color: var(--brand);
+  margin: 0 0 12px;
+}
+
+.vision-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.vision-grid h4 {
+  margin: 0 0 6px;
+  color: #222;
+}
+
+.vision-grid p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about-values, .vision-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero {
+    gap: 20px;
+  }
+
+  .about-image {
+    order: 2;
+  }
+}
+.value-card .icon svg {
+  width: 40px;
+  height: 40px;
+  fill: #ec4899;
+  transition: transform 0.3s, fill 0.3s;
+}
+
+.value-card:hover .icon svg {
+  transform: scale(1.15);
+  fill: #d63687; /* darker pink on hover */
+}
+
