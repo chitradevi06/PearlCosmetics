@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/pearl-cosmetics/static/css/main.37aa0521.css",
+    "main.js": "/pearl-cosmetics/static/js/main.6fd38e1d.js",
+    "static/js/453.cf580eb9.chunk.js": "/pearl-cosmetics/static/js/453.cf580eb9.chunk.js",
+    "index.html": "/pearl-cosmetics/index.html",
+    "main.37aa0521.css.map": "/pearl-cosmetics/static/css/main.37aa0521.css.map",
+    "main.6fd38e1d.js.map": "/pearl-cosmetics/static/js/main.6fd38e1d.js.map",
+    "453.cf580eb9.chunk.js.map": "/pearl-cosmetics/static/js/453.cf580eb9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.37aa0521.css",
+    "static/js/main.6fd38e1d.js"
+  ]
+}
